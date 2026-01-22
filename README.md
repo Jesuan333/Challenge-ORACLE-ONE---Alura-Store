@@ -1,3 +1,5 @@
+<img width="800" height="800" alt="image" src="https://i.pinimg.com/736x/5d/d7/71/5dd771fbe9840d0ea3360baed34d5481.jpg" />
+
 ## Challenge-ORACLE-ONE---Alura-Store
 Identificar a loja com menor eficiência e apresentar uma recomendação final baseada nos dados.
 
@@ -17,3 +19,20 @@ Mínimo de 3 gráficos diferentes, que podem incluir gráficos de barras, pizza,
 ### Apresentar uma recomendação:
 
 Após as análises, escreva um texto explicando qual loja o Senhor João deve vender e por quê, com base nos dados apresentados.
+
+---
+##Linguagem utilizada
+
+<img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/7e4ecb64-0551-4bcc-952c-fb00904cf807" />
+
+Ferramenta usada: 
+
+<img width="40" height="26" alt="image" src="https://github.com/user-attachments/assets/41d333af-0973-4054-a800-70c71d69a6df" />
+
+Biblitotecas: 
+
+<img width="100" height="70" alt="image" src="https://github.com/user-attachments/assets/2d2cb2ed-3476-4172-994b-0e541ba4c7f9" />
+
+<img width="100" height="50" alt="image" src="https://pandas.pydata.org/static/img/pandas.svg" />
+
+
