@@ -21,7 +21,7 @@ Mínimo de 3 gráficos diferentes, que podem incluir gráficos de barras, pizza,
 Após as análises, escreva um texto explicando qual loja o Senhor João deve vender e por quê, com base nos dados apresentados.
 
 ---
-##Linguagem utilizada
+#Linguagem utilizada
 
 <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/7e4ecb64-0551-4bcc-952c-fb00904cf807" />
 
